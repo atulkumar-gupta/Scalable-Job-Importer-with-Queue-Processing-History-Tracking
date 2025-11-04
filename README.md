@@ -1,2 +1,4 @@
-# Scalable-Job-Importer-with-Queue-Processing-History-Tracking
-A sample project.
+# Client (Next.js)
+Dev: `npm run dev` (port 3000)
+The client proxies `/api/imports/logs` to backend using Next API route.
+In Docker the client depends on server to be up.
